@@ -1,8 +1,9 @@
+
 # Marketing Uplift Modelling: Email Targeting
 
 Which customers should receive a marketing email? A response model finds people likely to visit. An uplift model finds people who visit **because of** the email.
 
-![App screenshot](screenshot.png)
+<img width="1333" height="821" alt="Screenshot" src="https://github.com/user-attachments/assets/9237d5cb-0a30-411f-abe9-4c00038bfa21" />
 
 ## Data
 
