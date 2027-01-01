@@ -45,3 +45,6 @@ Compared response models, S-learner, T-learner and class transformation using 5-
 pip install -r requirements.txt
 python -m streamlit run app/streamlit_app.py
 ```
+
+## 👤 Author
+Bimal Deep Final-year, Department of Materials Science and Engineering, IIT Kanpur
